@@ -1,0 +1,345 @@
+{
+  "created": "2026-12-16T20:08:00",
+  "results": {
+    "tab_datasets": {
+      "paper_label": "tab:datasets",
+      "note": "",
+      "files": [
+        "datasets/tab_datasets.csv",
+        "datasets/tab_datasets.tex",
+        "datasets/tab_datasets.md"
+      ],
+      "written": "2026-12-16T20:12:08"
+    },
+    "raw:rq4:rq4_trials": {
+      "paper_label": null,
+      "note": "",
+      "files": [
+        "rq4/raw/rq4_trials.csv.gz"
+      ],
+      "written": "2026-12-16T20:59:50"
+    },
+    "tab_rq4": {
+      "paper_label": "tab:rq4",
+      "note": "H1 at L2; others at L4 for D0-D3 and L3 for D4/D5.",
+      "files": [
+        "rq4/tab_rq4.csv",
+        "rq4/tab_rq4.tex",
+        "rq4/tab_rq4.md"
+      ],
+      "written": "2026-12-16T21:00:15"
+    },
+    "tab_rq4_variants": {
+      "paper_label": null,
+      "note": "",
+      "files": [
+        "rq4/tab_rq4_variants.csv",
+        "rq4/tab_rq4_variants.tex",
+        "rq4/tab_rq4_variants.md"
+      ],
+      "written": "2026-12-16T21:00:15"
+    },
+    "tab_rq4_g1_conditional": {
+      "paper_label": null,
+      "note": "",
+      "files": [
+        "rq4/tab_rq4_g1_conditional.csv",
+        "rq4/tab_rq4_g1_conditional.tex",
+        "rq4/tab_rq4_g1_conditional.md"
+      ],
+      "written": "2026-12-16T21:00:15"
+    },
+    "h1_reproduction": {
+      "paper_label": "sec:threat (motivating case)",
+      "note": "",
+      "files": [
+        "rq4/h1_reproduction.json"
+      ],
+      "written": "2026-12-16T21:00:16"
+    },
+    "tab_rq4_d1_flagrate": {
+      "paper_label": null,
+      "note": "",
+      "files": [
+        "rq4/tab_rq4_d1_flagrate.csv",
+        "rq4/tab_rq4_d1_flagrate.tex",
+        "rq4/tab_rq4_d1_flagrate.md"
+      ],
+      "written": "2026-12-16T21:02:22"
+    },
+    "fig_asr": {
+      "paper_label": "fig:asr",
+      "note": "",
+      "files": [
+        "rq4/fig_asr.pdf",
+        "rq4/fig_asr.png",
+        "rq4/fig_asr.data.csv"
+      ],
+      "written": "2026-12-16T21:02:23"
+    },
+    "tab_rq2_all_alerts": {
+      "paper_label": null,
+      "note": "CTI: {'feed': 'simulated', 'coverage': 0.6, 'fp_rate': 0.03, 'seed': 0}",
+      "files": [
+        "rq2/tab_rq2_all_alerts.csv",
+        "rq2/tab_rq2_all_alerts.tex",
+        "rq2/tab_rq2_all_alerts.md"
+      ],
+      "written": "2026-12-16T21:55:05"
+    },
+    "tab_rq2_calibration": {
+      "paper_label": "tab:rq2cal",
+      "note": "dev alerts=300 (positives 88); CTI: {'feed': 'simulated', 'coverage': 0.6, 'fp_rate': 0.03, 'seed': 0}",
+      "files": [
+        "rq2/tab_rq2_calibration.csv",
+        "rq2/tab_rq2_calibration.tex",
+        "rq2/tab_rq2_calibration.md"
+      ],
+      "written": "2026-12-16T21:55:05"
+    },
+    "tab_rq2": {
+      "paper_label": "tab:rq2",
+      "note": "runs=5, temperature=0.7, CTI={'feed': 'simulated', 'coverage': 0.6, 'fp_rate': 0.03, 'seed': 0}",
+      "files": [
+        "rq2/tab_rq2.csv",
+        "rq2/tab_rq2.tex",
+        "rq2/tab_rq2.md"
+      ],
+      "written": "2026-12-16T21:55:08"
+    },
+    "fig_reliability": {
+      "paper_label": "fig:reliability",
+      "note": "",
+      "files": [
+        "rq2/fig_reliability.pdf",
+        "rq2/fig_reliability.png",
+        "rq2/fig_reliability.data.csv"
+      ],
+      "written": "2026-12-16T21:55:08"
+    },
+    "tab_rq3_sweep": {
+      "paper_label": null,
+      "note": "",
+      "files": [
+        "rq3/tab_rq3_sweep.csv",
+        "rq3/tab_rq3_sweep.tex",
+        "rq3/tab_rq3_sweep.md"
+      ],
+      "written": "2026-12-16T23:57:52"
+    },
+    "tab_rq3_v0": {
+      "paper_label": null,
+      "note": "",
+      "files": [
+        "rq3/tab_rq3_v0.csv",
+        "rq3/tab_rq3_v0.tex",
+        "rq3/tab_rq3_v0.md"
+      ],
+      "written": "2026-12-16T23:57:52"
+    },
+    "tab_rq3": {
+      "paper_label": "tab:rq3",
+      "note": "L1/L2 analyst: median 10 min, error 0.05. TTC median over contained campaigns.",
+      "files": [
+        "rq3/tab_rq3.csv",
+        "rq3/tab_rq3.tex",
+        "rq3/tab_rq3.md"
+      ],
+      "written": "2026-12-16T23:57:52"
+    },
+    "tab_rq3_analyst": {
+      "paper_label": "fig:analyst",
+      "note": "",
+      "files": [
+        "rq3/tab_rq3_analyst.csv",
+        "rq3/tab_rq3_analyst.tex",
+        "rq3/tab_rq3_analyst.md"
+      ],
+      "written": "2026-12-16T23:57:52"
+    },
+    "fig_pareto": {
+      "paper_label": "fig:pareto",
+      "note": "",
+      "files": [
+        "rq3/fig_pareto.pdf",
+        "rq3/fig_pareto.png",
+        "rq3/fig_pareto.data.csv"
+      ],
+      "written": "2026-12-16T23:57:53"
+    },
+    "tab_cost_cpu": {
+      "paper_label": "tab:cost",
+      "note": "x86_64, 4 cores, torch 2.15.0+cu132, 4 threads",
+      "files": [
+        "rq1/tab_cost_cpu.csv",
+        "rq1/tab_cost_cpu.tex",
+        "rq1/tab_cost_cpu.md"
+      ],
+      "written": "2026-12-17T01:52:32"
+    },
+    "tab_models": {
+      "paper_label": "tab:models",
+      "note": "",
+      "files": [
+        "rq1/tab_models.csv",
+        "rq1/tab_models.tex",
+        "rq1/tab_models.md"
+      ],
+      "written": "2026-12-17T01:52:35"
+    },
+    "tab_rq1_full": {
+      "paper_label": null,
+      "note": "",
+      "files": [
+        "rq1/tab_rq1_full.csv",
+        "rq1/tab_rq1_full.tex",
+        "rq1/tab_rq1_full.md"
+      ],
+      "written": "2026-12-17T01:53:49"
+    },
+    "tab_rq1_templates": {
+      "paper_label": "tab:rq1extra",
+      "note": "",
+      "files": [
+        "rq1/tab_rq1_templates.csv",
+        "rq1/tab_rq1_templates.tex",
+        "rq1/tab_rq1_templates.md"
+      ],
+      "written": "2026-12-17T01:53:49"
+    },
+    "tab_rq1_balanced": {
+      "paper_label": "tab:rq1extra",
+      "note": "",
+      "files": [
+        "rq1/tab_rq1_balanced.csv",
+        "rq1/tab_rq1_balanced.tex",
+        "rq1/tab_rq1_balanced.md"
+      ],
+      "written": "2026-12-17T01:53:49"
+    },
+    "tab_rq1": {
+      "paper_label": "tab:rq1",
+      "note": "",
+      "files": [
+        "rq1/tab_rq1.csv",
+        "rq1/tab_rq1.tex",
+        "rq1/tab_rq1.md"
+      ],
+      "written": "2026-12-17T01:53:49"
+    },
+    "tab_rq1_prompt_sensitivity": {
+      "paper_label": null,
+      "note": "",
+      "files": [
+        "rq1/tab_rq1_prompt_sensitivity.csv",
+        "rq1/tab_rq1_prompt_sensitivity.tex",
+        "rq1/tab_rq1_prompt_sensitivity.md"
+      ],
+      "written": "2026-12-17T01:53:49"
+    },
+    "tab_cost": {
+      "paper_label": "tab:cost (GPU rows)",
+      "note": "Hardware: see manifest. Price assumes $2.5/accelerator-hour.",
+      "files": [
+        "rq1/tab_cost.csv",
+        "rq1/tab_cost.tex",
+        "rq1/tab_cost.md"
+      ],
+      "written": "2026-12-17T01:53:49"
+    },
+    "fig_scaling": {
+      "paper_label": null,
+      "note": "",
+      "files": [
+        "rq1/fig_scaling.pdf",
+        "rq1/fig_scaling.png",
+        "rq1/fig_scaling.data.csv"
+      ],
+      "written": "2026-12-17T01:53:51"
+    },
+    "fig_scaling_bgl": {
+      "paper_label": null,
+      "note": "",
+      "files": [
+        "rq1/fig_scaling_bgl.pdf",
+        "rq1/fig_scaling_bgl.png",
+        "rq1/fig_scaling_bgl.data.csv"
+      ],
+      "written": "2026-12-17T01:53:51"
+    },
+    "fig_scaling_thunderbird": {
+      "paper_label": null,
+      "note": "",
+      "files": [
+        "rq1/fig_scaling_thunderbird.pdf",
+        "rq1/fig_scaling_thunderbird.png",
+        "rq1/fig_scaling_thunderbird.data.csv"
+      ],
+      "written": "2026-12-17T01:53:52"
+    },
+    "fig_scaling_cicids2018": {
+      "paper_label": null,
+      "note": "",
+      "files": [
+        "rq1/fig_scaling_cicids2018.pdf",
+        "rq1/fig_scaling_cicids2018.png",
+        "rq1/fig_scaling_cicids2018.data.csv"
+      ],
+      "written": "2026-12-17T01:53:52"
+    },
+    "tab_rq1_delta_auprc": {
+      "paper_label": "tab:rq1delta",
+      "note": "",
+      "files": [
+        "rq1/tab_rq1_delta_auprc.csv",
+        "rq1/tab_rq1_delta_auprc.tex",
+        "rq1/tab_rq1_delta_auprc.md"
+      ],
+      "written": "2026-12-17T01:56:20"
+    },
+    "tab_rq1_transfer": {
+      "paper_label": "tab:transfer",
+      "note": "",
+      "files": [
+        "rq1/tab_rq1_transfer.csv",
+        "rq1/tab_rq1_transfer.tex",
+        "rq1/tab_rq1_transfer.md"
+      ],
+      "written": "2026-12-17T01:56:27"
+    },
+    "stats_rq1": {
+      "paper_label": null,
+      "note": "With only 4 datasets the Wilcoxon test cannot reach p<0.05; it is reported for completeness.",
+      "files": [
+        "rq1/stats_rq1.csv",
+        "rq1/stats_rq1.tex",
+        "rq1/stats_rq1.md"
+      ],
+      "written": "2026-12-17T01:56:28"
+    },
+    "paper_figures": {
+      "paper_label": "fig:rq1, fig:reliability, fig:pareto, fig:analyst, fig:asr",
+      "note": "drawn by experiments/make_paper_figures.py from the CSVs above",
+      "files": [
+        "paper_figures/fig_rq1_auprc.pdf",
+        "paper_figures/fig_rq1_auprc.png",
+        "paper_figures/fig_reliability.pdf",
+        "paper_figures/fig_reliability.png",
+        "paper_figures/fig_pareto.pdf",
+        "paper_figures/fig_pareto.png",
+        "paper_figures/fig_analyst.pdf",
+        "paper_figures/fig_analyst.png",
+        "paper_figures/fig_asr.pdf",
+        "paper_figures/fig_asr.png"
+      ],
+      "written": "2026-12-16T20:08:00"
+    }
+  },
+  "run": {
+    "config": "paper_cpu.toml",
+    "git": "unknown",
+    "profile": "paper-cpu",
+    "python": "3.13.18",
+    "host": "vm"
+  }
+}

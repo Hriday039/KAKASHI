@@ -1,0 +1,21 @@
+test,model,dataset,stat(b-c),p,p_holm
+McNemar vs distilbert-mnli,deberta-v3-large-mnli,ait,570.0,6.655880954640065e-124,9.983821431960098e-123
+McNemar vs distilbert-mnli,deberta-v3-large-mnli,bgl,-53.0,3.4644887522337793e-06,3.118039877010401e-05
+McNemar vs distilbert-mnli,deberta-v3-large-mnli,thunderbird,-587.0,1.3231044800116524e-165,2.3815880640209743e-164
+McNemar vs distilbert-mnli,deberta-v3-large-mnli,cicids2018,-112.0,1.1631274627049545e-05,8.141892238934681e-05
+McNemar vs distilbert-mnli,qwen3-0.6b,ait,566.0,1.3743387950588023e-89,1.9240743130823232e-88
+McNemar vs distilbert-mnli,qwen3-0.6b,bgl,-226.0,3.683048075448821e-43,4.0513528829937034e-42
+McNemar vs distilbert-mnli,qwen3-0.6b,thunderbird,-585.0,6.5457874482687034e-155,1.1127838662056795e-153
+McNemar vs distilbert-mnli,qwen3-0.6b,cicids2018,-308.0,8.270963651077062e-44,1.0752252746400181e-42
+McNemar vs distilbert-mnli,drain-iforest,ait,-13.0,0.0009765625,0.005859375
+McNemar vs distilbert-mnli,drain-iforest,bgl,-1030.0,0.0,0.0
+McNemar vs distilbert-mnli,drain-iforest,thunderbird,-470.0,1.3463470653696835e-133,2.1541553045914937e-132
+McNemar vs distilbert-mnli,drain-iforest,cicids2018,-308.0,8.270963651077062e-44,1.0752252746400181e-42
+McNemar vs distilbert-mnli,tfidf-lr,ait,868.0,1.7444933759885047e-201,3.314537414378159e-200
+McNemar vs distilbert-mnli,tfidf-lr,bgl,12.0,0.028959274291992188,0.14479637145996094
+McNemar vs distilbert-mnli,tfidf-lr,thunderbird,110.0,1.5407439555097887e-33,1.5407439555097887e-32
+McNemar vs distilbert-mnli,tfidf-lr,cicids2018,108.0,5.764868127892496e-06,4.611894502313997e-05
+Wilcoxon AUPRC across datasets vs distilbert-mnli,deberta-v3-large-mnli,all,0.20853782899647855,0.125,0.5
+Wilcoxon AUPRC across datasets vs distilbert-mnli,qwen3-0.6b,all,0.1830231007378605,0.875,1.0
+Wilcoxon AUPRC across datasets vs distilbert-mnli,drain-iforest,all,0.016373371307891568,0.875,1.0
+Wilcoxon AUPRC across datasets vs distilbert-mnli,tfidf-lr,all,0.18085727645662086,0.625,1.0

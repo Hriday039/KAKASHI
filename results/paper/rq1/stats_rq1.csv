@@ -1,0 +1,21 @@
+test,model,dataset,stat(b-c),p,p_holm
+McNemar on decisions at tau* vs distilbert-mnli,deberta-v3-large-mnli,ait,-247.0,6.9742298489520675e-06,3.4871149244760334e-05
+McNemar on decisions at tau* vs distilbert-mnli,deberta-v3-large-mnli,bgl,-643.0,1.2449977018623943e-90,1.3694974720486338e-89
+McNemar on decisions at tau* vs distilbert-mnli,deberta-v3-large-mnli,thunderbird,3252.0,0.0,0.0
+McNemar on decisions at tau* vs distilbert-mnli,deberta-v3-large-mnli,cicids2018,-1482.0,3.088158092105292e-85,3.0881580921052924e-84
+McNemar on decisions at tau* vs distilbert-mnli,drain-iforest,ait,-5233.0,0.0,0.0
+McNemar on decisions at tau* vs distilbert-mnli,drain-iforest,bgl,-5503.0,0.0,0.0
+McNemar on decisions at tau* vs distilbert-mnli,drain-iforest,thunderbird,-1509.0,4.539405403807673e-192,5.447286484569208e-191
+McNemar on decisions at tau* vs distilbert-mnli,drain-iforest,cicids2018,-2267.0,6.090686629802e-311,7.9178926187424e-310
+McNemar on decisions at tau* vs distilbert-mnli,tfidf-lr,ait,2003.0,0.0,0.0
+McNemar on decisions at tau* vs distilbert-mnli,tfidf-lr,bgl,-320.0,1.002887210156571e-23,6.017323260939426e-23
+McNemar on decisions at tau* vs distilbert-mnli,tfidf-lr,thunderbird,5568.0,0.0,0.0
+McNemar on decisions at tau* vs distilbert-mnli,tfidf-lr,cicids2018,1254.0,4.807345552298578e-79,4.32661099706872e-78
+McNemar on decisions at tau* vs distilbert-mnli,distilbert-ft,ait,1994.0,0.0,0.0
+McNemar on decisions at tau* vs distilbert-mnli,distilbert-ft,bgl,-543.0,2.7878461931184032e-55,2.2302769544947226e-54
+McNemar on decisions at tau* vs distilbert-mnli,distilbert-ft,thunderbird,5573.0,0.0,0.0
+McNemar on decisions at tau* vs distilbert-mnli,distilbert-ft,cicids2018,865.0,1.761400701625394e-30,1.2329804911377759e-29
+Wilcoxon AUPRC across datasets vs distilbert-mnli,deberta-v3-large-mnli,all,-0.008427025489286658,0.875,1.0
+Wilcoxon AUPRC across datasets vs distilbert-mnli,drain-iforest,all,-0.18010343865621545,0.625,1.0
+Wilcoxon AUPRC across datasets vs distilbert-mnli,tfidf-lr,all,0.4469382565014624,0.125,0.5
+Wilcoxon AUPRC across datasets vs distilbert-mnli,distilbert-ft,all,0.4407341030920964,0.25,0.75

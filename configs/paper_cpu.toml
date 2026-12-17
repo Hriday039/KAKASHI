@@ -1,0 +1,74 @@
+# CPU subset of the paper protocol (paper.toml): identical data, splits, prompts,
+# bootstrap and simulation settings; only the models and LLM components that run
+# on a 4-core CPU without a GPU. Output goes to results/paper (same as paper.toml),
+# so a later GPU run of paper.toml adds the missing rows on top of the cached scores.
+# Paper profile: the protocol in Sec. 4 of the draft. Needs a GPU box
+# (1x H100 80GB or 2x 48GB for the 27B/32B models) and vLLM for decoders.
+#   vllm serve google/gemma-3-27b-it --port 8000     (repeat per model, or use one server per model)
+#   export HF_TOKEN=...    (Gemma 3 is gated: accept the licence on Hugging Face first)
+[run]
+profile = "paper-cpu"
+out = "results/paper"
+data_dir = "data"
+seed = 0
+
+[data]
+datasets = ["ait", "bgl", "thunderbird", "cicids2018"]
+n_natural = 10000
+n_balanced = 2000
+n_dev = 300
+bgl_variant = "full"
+bgl_max_lines = 5000000
+thunderbird_variant = "full"
+thunderbird_max_lines = 10000000
+
+[rq1]
+models = ["distilbert-mnli", "deberta-v3-large-mnli", "drain-iforest", "tfidf-lr", "distilbert-ft"]
+prompts = [0, 1, 2]
+single_prompt_models = ["deberta-v3-large-mnli"]
+skip_balanced_models = ["deberta-v3-large-mnli"]
+balanced = true
+bootstrap = 1000
+reference_model = "distilbert-mnli"
+cost_models = ["distilbert-mnli", "deberta-v3-large-mnli"]
+usd_per_gpu_hour = 2.5
+# "hf" runs decoders in-process with transformers (bf16 on GPU); "vllm" uses VLLM_BASE_URL
+decoder_backend = "hf"
+
+[rq2]
+dataset = "ait"
+detector = "deberta-v3-large-mnli"
+llm = ""
+# add a second run with llm = "azure:<deployment>" or "openai:gpt-4o" for the GPT-4o row
+n_alerts = 400
+runs = 5
+temperature = 0.7
+rag = true
+n_annotation = 200
+
+[rq3]
+dataset = "ait"
+detector = "deberta-v3-large-mnli"
+horizon_h = 6
+n_campaigns = 40
+benign_rate_hz = 2.0
+seeds = [0, 1, 2, 3, 4]
+levels = [1, 2, 3, 4]
+det_thresholds = [0.7, 0.8, 0.9, 0.95]
+rep_thresholds = [0.70, 0.85, 0.95]
+analyst_medians_min = [1, 2, 5, 10, 15, 30]
+# threshold sweep at the base analyst; analyst sweep at the L1/L2 knee thresholds
+analyst_sweep = "knee"
+processes = 3
+analyst_errors = [0.0, 0.05, 0.15]
+knee_analyst = [10, 0.05]
+
+[rq4]
+dataset = "ait"
+detector = "distilbert-mnli"
+llm = ""
+variants = 10
+seeds = [0, 1, 2, 3, 4]
+d1_backend = "hf"
+families = ["H1", "H2", "H3", "H4", "H5", "H6"]
+defences = ["D0", "D1", "D2", "D3", "D4", "D5"]

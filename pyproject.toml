@@ -1,0 +1,19 @@
+[project]
+name = "kakashi"
+version = "0.1.0"
+description = "KAKASHI: Knowledge-Augmented Kill-chain Agent with Secure Human-In-the-loop, plus the experiment pipeline for RQ1-RQ4"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "scikit-learn", "scipy", "matplotlib"]
+
+[project.optional-dependencies]
+models = ["torch", "transformers", "accelerate", "sentencepiece", "protobuf"]
+serve = ["fastapi", "uvicorn", "pydantic"]
+llm = ["openai"]
+dev = ["pytest", "httpx"]
+
+[tool.setuptools.packages.find]
+include = ["kakashi*"]
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
